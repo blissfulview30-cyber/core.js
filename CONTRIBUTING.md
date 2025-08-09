@@ -11,7 +11,8 @@ Thank you 💖
 
 Before you create a new Issue:
 
-1. Please make sure there is no [open issue](https://github.com/owner/core.js/issues?utf8=%E2%9C%93&q=is%3Aissue) yet.
+1. Please make sure there is no [open is
+sue](https://github.com/owner/core.js/issues?utf8=%E2%9C%93&q=is%3Aissue) yet.
 2. If it is a bug report, include the steps to reproduce the issue. If possible, create a reproducible test case on [runkit.com](https://runkit.com/). Example: https://runkit.com/gr2m/octokit-rest-js-1808
 3. If it is a feature request, please share the motivation for the new feature, what alternatives you tried, and how you would implement it.
 4. Please include links to the corresponding GitHub documentation.
@@ -30,8 +31,8 @@ npm install
 
 Run the tests before making changes to make sure the local setup is working as expected
 
-```shell
-npm test
+```shellnpm
+pm test
 ```
 
 ## Submitting the Pull Request
